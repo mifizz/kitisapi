@@ -1,0 +1,19 @@
+{
+  "name": "kitisapi",
+  "module": "app.ts",
+  "type": "module",
+  "private": true,
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "fast-glob": "^3.3.3",
+    "hono": "^4.11.3",
+    "iconv-lite": "^0.7.0",
+    "zstd.ts": "^1.1.3"
+  }
+}

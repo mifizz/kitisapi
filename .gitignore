@@ -1,0 +1,13 @@
+*
+!.gitignore
+!app.ts
+!src
+src/*
+!src/api.ts
+!src/types.ts
+!bun.lock
+!config.json
+!lecturers_full.json
+!package.json
+!README.md
+!tsconfig.json
